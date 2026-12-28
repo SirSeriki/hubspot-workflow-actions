@@ -1,0 +1,12 @@
+{
+  "name": "hubspot-workflow-actions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tested custom code actions for HubSpot workflows.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.js"
+  }
+}
